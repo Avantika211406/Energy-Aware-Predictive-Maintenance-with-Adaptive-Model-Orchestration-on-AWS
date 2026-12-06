@@ -1,0 +1,3 @@
+Model,Accuracy,Precision,Recall,F1 Score,Training Time (seconds),Inference Time (ms/sample)
+Random Forest,1.0,1.0,1.0,1.0,0.34375699993688613,0.0166197499493137
+XGBoost,1.0,1.0,1.0,1.0,0.2769489000784233,0.0076007499592378736

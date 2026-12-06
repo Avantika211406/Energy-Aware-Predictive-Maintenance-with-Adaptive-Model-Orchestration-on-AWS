@@ -1,0 +1,79 @@
+{
+    "benchmark_timestamp": "2026-11-03T22:19:53.305109",
+    "operating_system": "Windows-10-10.0.26200-SP0",
+    "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+    "python_version": "3.10.9",
+    "onnxruntime_version": "1.23.2",
+    "execution_provider": "CPUExecutionProvider",
+    "warmup_runs": 50,
+    "benchmark_runs": 1000,
+    "edge_slowdown_factor": 1.0,
+    "assumed_device_power_watts": 5.0,
+    "models": [
+        {
+            "model": "Random Forest",
+            "accuracy_percent": 100.0,
+            "mean_latency_ms": 0.06852799945045263,
+            "median_latency_ms": 0.06425002356991172,
+            "p95_latency_ms": 0.09404001757502552,
+            "p99_latency_ms": 0.26123200776055433,
+            "latency_std_ms": 0.03624641780503458,
+            "throughput_samples_per_second": 14592.575414710944,
+            "memory_increase_mb": 6.1484375,
+            "model_size_mb": 0.08070087432861328,
+            "estimated_energy_mj_per_inference": 0.34263999725226313
+        },
+        {
+            "model": "XGBoost",
+            "accuracy_percent": 100.0,
+            "mean_latency_ms": 0.07711260009091347,
+            "median_latency_ms": 0.07260002894327044,
+            "p95_latency_ms": 0.09000498685054481,
+            "p99_latency_ms": 0.11521406122483303,
+            "latency_std_ms": 0.023141309140805137,
+            "throughput_samples_per_second": 12968.049304796228,
+            "memory_increase_mb": 0.140625,
+            "model_size_mb": 0.04738044738769531,
+            "estimated_energy_mj_per_inference": 0.3855630004545674
+        },
+        {
+            "model": "1D CNN",
+            "accuracy_percent": 100.0,
+            "mean_latency_ms": 0.9161521983332932,
+            "median_latency_ms": 0.8972999639809132,
+            "p95_latency_ms": 1.144059980288148,
+            "p99_latency_ms": 1.3388540630694477,
+            "latency_std_ms": 0.13606694042850295,
+            "throughput_samples_per_second": 1091.5216945604088,
+            "memory_increase_mb": 0.39453125,
+            "model_size_mb": 0.1712169647216797,
+            "estimated_energy_mj_per_inference": 4.580760991666466
+        },
+        {
+            "model": "LSTM",
+            "accuracy_percent": 100.0,
+            "mean_latency_ms": 3.2612014998449013,
+            "median_latency_ms": 3.2357500167563558,
+            "p95_latency_ms": 4.329410009086131,
+            "p99_latency_ms": 4.8987050470896065,
+            "latency_std_ms": 0.6050571046983603,
+            "throughput_samples_per_second": 306.63545323634827,
+            "memory_increase_mb": 0.26953125,
+            "model_size_mb": 0.0786447525024414,
+            "estimated_energy_mj_per_inference": 16.306007499224506
+        },
+        {
+            "model": "Spectrogram CNN",
+            "accuracy_percent": 100.0,
+            "mean_latency_ms": 0.8313698014244437,
+            "median_latency_ms": 0.6341499392874539,
+            "p95_latency_ms": 1.1926049948669968,
+            "p99_latency_ms": 3.4063999715726814,
+            "latency_std_ms": 1.7880198577381448,
+            "throughput_samples_per_second": 1202.834163914338,
+            "memory_increase_mb": 0.8984375,
+            "model_size_mb": 0.34377098083496094,
+            "estimated_energy_mj_per_inference": 4.156849007122219
+        }
+    ]
+}
