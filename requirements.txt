@@ -1,0 +1,15 @@
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+joblib
+xgboost
+torch
+onnx
+onnxruntime
+onnxmltools
+skl2onnx
+streamlit
+plotly
+psutil
